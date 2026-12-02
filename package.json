@@ -1,0 +1,9 @@
+{
+  "name": "forte-weihnachtsquiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live-Quiz für die Forte Weihnachtsfeier – ohne Login für Mitspielende",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

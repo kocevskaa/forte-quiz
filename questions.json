@@ -1,0 +1,256 @@
+{
+  "title": "Forte Christmas Quiz 2026",
+  "timer": 20,
+  "revealMode": "each",
+  "questions": [
+    {
+      "lead": "Heute vor 34 Jahren",
+      "q": "Was stand in der allerersten SMS der Welt, verschickt am 3. Dezember 1992?",
+      "options": [
+        "Hello World",
+        "Merry Christmas",
+        "Can you hear me?",
+        "Test 123"
+      ],
+      "correct": 1,
+      "explanation": "„Merry Christmas“. Der 22-jährige Entwickler Neil Papworth tippte sie am PC, weil Handys noch keine Tastatur hatten, und schickte sie an Richard Jarvis von Vodafone. Der war gerade auf der Firmen-Weihnachtsfeier.",
+      "punchline": "Eine Antwort kam nie, sein Handy konnte noch keine SMS schreiben. Ihr habt heute keine Ausrede."
+    },
+    {
+      "q": "Welches dieser Produkte wurde von einer generativen KI erfunden?",
+      "options": [
+        "Ventilator-Stäbchen",
+        "Wischmopp-Strampler",
+        "Schuh-Regenschirme",
+        "Doppel-Regenschirm",
+        "Keines davon"
+      ],
+      "images": [
+        "/img/ki-1-ventilator-staebchen.jpg",
+        "/img/ki-2-wischmopp-strampler.jpg",
+        "/img/ki-3-schuh-schirme.jpg",
+        "/img/ki-4-doppelschirm.jpg",
+        ""
+      ],
+      "correct": 4,
+      "explanation": "Keines davon. Alle diese Produktideen existieren tatsächlich. Einige stammen aus der japanischen Tradition des Chindōgu – absurde Erfindungen, die Alltagsprobleme auf möglichst umständliche Weise lösen.",
+      "punchline": "Auch ohne KI waren wir Menschen schon hervorragend darin, Lösungen für Probleme zu entwickeln, die niemand hat."
+    },
+    {
+      "q": "Wie viel Prozent Alkohol muss Glühwein in Deutschland mindestens haben, um Glühwein heißen zu dürfen?",
+      "options": [
+        "5 %",
+        "7 %",
+        "9 %",
+        "12 %"
+      ],
+      "correct": 1,
+      "explanation": "7 %. Glühwein muss mindestens 7 % und darf höchstens 14,5 % Vol. Alkohol haben, sonst darf er nicht „Glühwein“ heißen.",
+      "punchline": "Nur falls heute Abend jemand nachrechnen möchte."
+    },
+    {
+      "q": "Wie hieß der erste Chatbot der Welt, 1966 am MIT entwickelt?",
+      "options": [
+        "ALEXA",
+        "ELIZA",
+        "CLIPPY",
+        "HAL"
+      ],
+      "correct": 1,
+      "explanation": "ELIZA. Der in Berlin geborene Informatiker Joseph Weizenbaum ließ sie eine Psychotherapeutin spielen: Sie machte aus Aussagen einfach Gegenfragen. Weizenbaum war erschrocken, wie ernst die Leute das nahmen. Seine eigene Sekretärin bat ihn, den Raum zu verlassen, damit sie in Ruhe mit ELIZA reden konnte.",
+      "punchline": "„Und wie fühlen Sie sich dabei, dass die Weihnachtsfeier schon morgen ist?“"
+    },
+    {
+      "lead": "Wie hat man sich 1995 das Internet vorgestellt?",
+      "q": "Welches Unternehmen hat dieses Interface 1995 tatsächlich auf den Markt gebracht?",
+      "image": "/img/ki-5-microsoft-bob.jpg",
+      "options": [
+        "Nintendo",
+        "Microsoft",
+        "IKEA",
+        "Disney"
+      ],
+      "correct": 1,
+      "explanation": "Microsoft Bob. Microsoft wollte die Bedienung von Computern intuitiver machen, indem der Desktop durch ein virtuelles Wohnzimmer ersetzt wurde. Anwendungen wurden über Einrichtungsgegenstände geöffnet. Ein Cartoon-Hund half bei der Bedienung.",
+      "punchline": "Wenn man die User Journey etwas zu wörtlich nimmt."
+    },
+    {
+      "lead": "Die Büroklammer",
+      "q": "In welchem Land wurde die Büroklammer im Zweiten Weltkrieg zum Symbol des Widerstands?",
+      "options": [
+        "Norwegen",
+        "Frankreich",
+        "Niederlande"
+      ],
+      "correct": 0,
+      "explanation": "Norwegen. Die Leute haben sie sich als stilles Zeichen des Zusammenhalts gegen die Besatzung an die Kleidung gesteckt. In der Nähe von Oslo steht sogar eine sieben Meter hohe Büroklammer-Statue."
+    },
+    {
+      "q": "Woraus baute Johann Hinrich Wichern 1839 in Hamburg den ersten Adventskranz?",
+      "options": [
+        "Aus einem alten Wagenrad",
+        "Aus einem Fassreifen",
+        "Aus einem Kuchenblech",
+        "Aus einem Kronleuchter"
+      ],
+      "correct": 0,
+      "explanation": "Aus einem Wagenrad. Die Kinder in seinem Heim fragten ständig, wann endlich Weihnachten ist. Also steckte er für jeden Tag bis Heiligabend eine Kerze auf das Rad, über 20 Stück. Tannengrün kam erst Jahrzehnte später dazu.",
+      "punchline": "Der erste Adventskalender. Mit leicht erhöhter Brandgefahr."
+    },
+    {
+      "q": "Was zeigte die erste Webcam der Welt, 1991 an der Universität Cambridge?",
+      "options": [
+        "Ein Aquarium",
+        "Eine Kaffeemaschine",
+        "Den Parkplatz",
+        "Einen Briefkasten"
+      ],
+      "correct": 1,
+      "explanation": "Eine Kaffeemaschine. Forschende im „Trojan Room“ wollten nicht mehr umsonst zur leeren Kanne laufen und richteten eine Kamera darauf. Ab 1993 konnte die ganze Welt im Internet zuschauen, ob noch Kaffee da ist.",
+      "punchline": "Die wichtigsten Innovationen entstehen eben immer noch an der Kaffeemaschine."
+    },
+    {
+      "q": "Wofür steht „GPT“ in ChatGPT?",
+      "options": [
+        "General Purpose Thinker",
+        "Generative Pre-trained Transformer",
+        "Großartig, Praktisch, Teuer",
+        "Global Prediction Tool"
+      ],
+      "correct": 1,
+      "explanation": "Generative Pre-trained Transformer. Generativ heißt, das Modell erzeugt neue Texte. Vortrainiert heißt, es hat vorher riesige Mengen Text gelesen. Und Transformer ist der Bauplan des Modells, den Google-Forschende 2017 vorgestellt haben.",
+      "punchline": "Antwort C war aber auch nicht ganz falsch."
+    },
+    {
+      "q": "Aus welchem Jahr stammt der älteste Beleg für ein Weihnachtsfest am 25. Dezember?",
+      "options": [
+        "1 n. Chr.",
+        "336 n. Chr.",
+        "800 n. Chr.",
+        "1223 n. Chr."
+      ],
+      "correct": 1,
+      "explanation": "336 n. Chr. in Rom. Die ersten Christen feierten Weihnachten noch gar nicht, und als Datum kamen lange viele Tage in Frage. Erst im 4. Jahrhundert setzte sich der 25. Dezember durch.",
+      "punchline": "Über 1.600 Jahre Übung, und trotzdem kaufen wir die Geschenke am 23."
+    },
+    {
+      "q": "Welche Ernährungsempfehlung hat Googles KI 2024 tatsächlich ausgesprochen?",
+      "options": [
+        "Jeden Morgen einen Teelöffel Sand essen.",
+        "Mindestens einen kleinen Stein pro Tag essen.",
+        "Zahnpasta als Nahrungsergänzungsmittel verwenden.",
+        "Kartoffeln grundsätzlich roh essen."
+      ],
+      "correct": 1,
+      "revealImage": "/img/ki-6-google-steine.jpg",
+      "explanation": "Googles AI Overview griff auf einen satirischen Artikel von The Onion zurück und empfahl, täglich mindestens einen kleinen Stein zu essen.",
+      "punchline": "Endlich eine KI, die auch die Mineralstoffversorgung berücksichtigt."
+    },
+    {
+      "lead": "Die Locher-Frage",
+      "q": "Wie weit liegen die beiden Löcher bei einem Standard-Locher auseinander?",
+      "options": [
+        "6 cm",
+        "8 cm",
+        "10 cm"
+      ],
+      "correct": 1,
+      "explanation": "8 cm. Das ist genormt, deshalb passt jedes gelochte Blatt in jeden Ordner. Den Locher hat übrigens ein Deutscher erfunden: Friedrich Soennecken hat ihn 1886 zum Patent angemeldet."
+    },
+    {
+      "q": "Wie viele echte Weihnachtsbäume werden in Deutschland jedes Jahr ungefähr verkauft?",
+      "options": [
+        "Rund 2 Millionen",
+        "Rund 8 Millionen",
+        "Rund 25 Millionen",
+        "Rund 60 Millionen"
+      ],
+      "correct": 2,
+      "explanation": "Rund 23 bis 25 Millionen. Die meisten davon sind Nordmanntannen, die ursprünglich aus dem Kaukasus stammen. Das größte Anbaugebiet in Deutschland ist das Sauerland.",
+      "punchline": "Und trotzdem ist am 23. Dezember nur noch der schiefe übrig."
+    },
+    {
+      "q": "Welches Land schenkt London seit 1947 jedes Jahr den großen Weihnachtsbaum am Trafalgar Square?",
+      "options": [
+        "Schweden",
+        "Norwegen",
+        "Kanada",
+        "Dänemark"
+      ],
+      "correct": 1,
+      "explanation": "Norwegen. Die Stadt Oslo bedankt sich damit für die britische Unterstützung im Zweiten Weltkrieg. Der Baum kommt aus den Wäldern rund um Oslo.",
+      "punchline": "Andere schicken Weihnachtskarten. Norwegen schickt eine Fichte."
+    },
+    {
+      "q": "Aus welcher Sprache stammt das Wort „Roboter“?",
+      "options": [
+        "Japanisch",
+        "Englisch",
+        "Tschechisch",
+        "Latein"
+      ],
+      "correct": 2,
+      "explanation": "Tschechisch. Der Schriftsteller Karel Čapek hat es 1920 in seinem Theaterstück „R.U.R.“ bekannt gemacht. Es kommt von „robota“, das heißt Fronarbeit, also Arbeit, die man machen muss, ob man will oder nicht.",
+      "punchline": "Ursprünglich also: jemand, der die Arbeit macht, auf die sonst keiner Lust hat."
+    },
+    {
+      "q": "Welcher dieser Browser ist der älteste?",
+      "options": [
+        "Mosaic",
+        "WorldWideWeb",
+        "Google Chrome",
+        "Internet Explorer"
+      ],
+      "correct": 1,
+      "explanation": "WorldWideWeb, später in Nexus umbenannt. Tim Berners-Lee hat ihn 1990 am CERN geschrieben. Danach kamen Mosaic (1993), Internet Explorer (1995) und Google Chrome (2008).",
+      "punchline": "Der Internet Explorer lädt die Antwort übrigens noch."
+    },
+    {
+      "q": "Nach wem ist Bluetooth benannt?",
+      "options": [
+        "Einem Wikingerkönig",
+        "Einem schwedischen Zahnarzt",
+        "Der Farbe des ersten Prototyps",
+        "Einer Haiart"
+      ],
+      "correct": 0,
+      "explanation": "Nach Harald Blauzahn, einem dänischen König aus dem 10. Jahrhundert, der Dänemark und Norwegen vereinte. So wie die Technik Geräte verbindet. Das Logo besteht aus seinen Initialen in Runenschrift.",
+      "punchline": "Verbindet bis heute Menschen. Meistens mit der falschen Box."
+    },
+    {
+      "lead": "Das Fax",
+      "q": "Was wurde zuerst erfunden: das Faxgerät oder das Telefon?",
+      "options": [
+        "Das Faxgerät",
+        "Das Telefon"
+      ],
+      "correct": 0,
+      "explanation": "Das Fax! Der Schotte Alexander Bain hat 1843 ein Patent auf eine Art Bildtelegraf angemeldet, das Telefon kam erst 1876. Das Fax ist also älter als das Telefon.",
+      "punchline": "Und trotzdem in manchen Büros immer noch im Einsatz."
+    },
+    {
+      "q": "Wer hat öffentlich zugegeben, dass die Tastenkombination Strg + Alt + Entf eigentlich ein Fehler war?",
+      "options": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Linus Torvalds",
+        "Mark Zuckerberg"
+      ],
+      "correct": 1,
+      "explanation": "Bill Gates. 2013 sagte er an der Harvard University, eine einzelne Taste wäre besser gewesen. Erfunden hat die Kombination aber der IBM-Ingenieur David Bradley.",
+      "punchline": "Für alle, die heute noch drei Finger brauchen, um sich einzuloggen."
+    },
+    {
+      "q": "In welchem Land ist es Tradition, an Weihnachten bei KFC zu essen?",
+      "options": [
+        "USA",
+        "Japan",
+        "Brasilien",
+        "Australien"
+      ],
+      "correct": 1,
+      "explanation": "Japan. Seit einer Werbekampagne von 1974 gilt Brathähnchen von KFC dort als Weihnachtsessen. Viele Familien bestellen ihren Eimer schon Wochen vorher.",
+      "punchline": "Eine Marketingkampagne, die seit 50 Jahren läuft. Davon träumen wir alle."
+    }
+  ]
+}
